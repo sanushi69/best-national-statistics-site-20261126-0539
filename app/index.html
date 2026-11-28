@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas — National Statistics, Clearly</title>
+<meta name="description" content="Real national statistics for eight countries: population, GDP, life expectancy, unemployment and internet use — every figure sourced, every chart drawn from the data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-name">StatAtlas</span>
+      <span class="brand-tag">National statistics, clearly</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="home">Overview</a>
+      <a href="#/rankings" data-nav="rankings">Rankings</a>
+      <a href="#/compare" data-nav="compare">Compare</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>StatAtlas</strong> — an independent statistics explorer. All figures come from the
+    World Bank's World Development Indicators, the ILO and the ITU; see the
+    <a href="#/sources">Sources</a> page for series codes and reference years.</p>
+    <p class="footer-note">Built as an entry for the make.fun bounty
+    “Make the best national statistics site”. Data retrieved November 2026.
+    This site works fully offline — no network requests, no tracking.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
